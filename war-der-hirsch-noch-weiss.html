@@ -1,1 +1,479 @@
+7s nachgedacht
 
+Aqui está o código do livro de receitas do Marcel. Mantive a estrutura e todos os controles da sua biblioteca, substituindo apenas o conteúdo pelo livro Rezepte aus der Schweiz – Rösti.
+
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rezepte aus der Schweiz – Rösti</title>
+
+  <!-- CSS DO LIVRO -->
+  <link rel="stylesheet" href="flipbuch2.css">
+
+  <!-- BIBLIOTECA PAGE FLIP -->
+  <script src="https://cdn.jsdelivr.net/npm/page-flip/dist/js/page-flip.browser.min.js"></script>
+</head>
+
+
+<body data-book-id="marcel-roesti">
+
+  <!-- =====================================================
+       FUNDO
+  ====================================================== -->
+
+  <div class="stars"></div>
+
+
+  <!-- =====================================================
+       ÁREA PRINCIPAL
+  ====================================================== -->
+
+  <main class="book-area">
+
+
+    <!-- ===================================================
+         CABEÇALHO
+    ==================================================== -->
+
+    <header class="book-header">
+
+      <h1>Rezepte aus der Schweiz</h1>
+
+      <p>Rösti</p>
+
+    </header>
+
+
+    <!-- =====================================================
+         CONTAINER DO LIVRO
+    ====================================================== -->
+
+    <div class="book-container">
+
+
+      <!-- =================================================
+           FLIPBOOK
+      ================================================== -->
+
+      <div id="flipbook">
+
+
+        <!-- =================================================
+             CAPA
+        ================================================== -->
+
+        <div class="page cover">
+
+          <img
+            src="bilder/receitas/06f814d2-bd47-41e8-8089-20efb0c70558.jpeg"
+            alt="Schweizer Rösti"
+          >
+
+        </div>
+
+
+        <!-- =================================================
+             PÁGINA 1
+             APRESENTAÇÃO
+        ================================================== -->
+
+        <div class="page reading-page">
+
+          <div class="page-content">
+
+            <img
+              src="bilder/receitas/06f814d2-bd47-41e8-8089-20efb0c70558.jpeg"
+              alt="Rösti aus der Schweiz"
+              class="page-image"
+            >
+
+            <div class="reading-text">
+
+              <div class="book-text auto-scroll">
+
+                <h2>Schweizer Rösti</h2>
+
+                <p>
+                  Rösti ist eines der bekanntesten Gerichte der Schweizer Küche.
+                </p>
+
+                <p>
+                  Mit wenigen Zutaten entsteht ein einfaches und köstliches
+                  Kartoffelgericht.
+                </p>
+
+                <p>
+                  In diesem Rezept zeigt Marcel, wie eine traditionelle
+                  Schweizer Rösti zubereitet wird.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PÁGINA 2
+             INGREDIENTES
+        ================================================== -->
+
+        <div class="page reading-page">
+
+          <div class="page-content">
+
+            <div class="reading-text">
+
+              <div class="book-text auto-scroll">
+
+                <h2>Zutaten</h2>
+
+                <p>
+                  600 g bis 1 kg Kartoffeln
+                </p>
+
+                <p>
+                  Butter oder Bratbutter
+                </p>
+
+                <p>
+                  Pfeffer
+                </p>
+
+                <p>
+                  Salz oder Gewürze nach Geschmack
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PÁGINA 3
+             PREPARAÇÃO – PRIMEIRA PARTE
+        ================================================== -->
+
+        <div class="page reading-page">
+
+          <div class="page-content">
+
+            <div class="reading-text">
+
+              <div class="book-text auto-scroll">
+
+                <h2>Zubereitung</h2>
+
+                <p>
+                  Wenig Bratbutter in einer beschichteten Bratpfanne
+                  heiss werden lassen.
+                </p>
+
+                <p>
+                  Die Kartoffeln beigeben und unter gelegentlichem
+                  Wenden etwa 5 Minuten anbraten.
+                </p>
+
+                <p>
+                  Die Rösti mithilfe einer Bratschaufel zu einem
+                  Kuchen formen.
+                </p>
+
+                <p>
+                  Danach die Rösti nicht mehr bewegen.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PÁGINA 4
+             PREPARAÇÃO – SEGUNDA PARTE
+        ================================================== -->
+
+        <div class="page reading-page">
+
+          <div class="page-content">
+
+            <div class="reading-text">
+
+              <div class="book-text auto-scroll">
+
+                <h2>Goldbraun braten</h2>
+
+                <p>
+                  Die Rösti offen bei mittlerer Hitze etwa
+                  15 Minuten weiterbraten.
+                </p>
+
+                <p>
+                  Einen flachen Teller auf die Pfanne legen und
+                  die Rösti vorsichtig auf den Teller stürzen.
+                </p>
+
+                <p>
+                  Noch etwas Bratbutter in die Pfanne geben.
+                </p>
+
+                <p>
+                  Die Rösti zurück in die Pfanne gleiten lassen.
+                </p>
+
+                <p>
+                  Offen weitere 15 Minuten fertig braten.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             PÁGINA 5
+             VÍDEO
+        ================================================== -->
+
+        <div class="page reading-page">
+
+          <div class="page-content">
+
+            <div class="reading-text">
+
+              <div class="book-text auto-scroll">
+
+                <h2>Videoanleitung</h2>
+
+                <p>
+                  Im Video zeigt Marcel Schritt für Schritt,
+                  wie die Schweizer Rösti zubereitet wird.
+                </p>
+
+                <div class="video-container">
+
+                  <iframe
+                    src="https://www.youtube.com/embed/kqwxUjXuXhY"
+                    title="Videoanleitung für Schweizer Rösti"
+                    frameborder="0"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FINAL
+        ================================================== -->
+
+        <div class="page end-page">
+
+          <div class="end-content">
+
+            <h2>Guten Appetit!</h2>
+
+            <p>
+              Ein Schweizer Rezept von Marcel.
+            </p>
+
+          </div>
+
+        </div>
+
+
+      </div>
+      <!-- FIM DO FLIPBOOK -->
+
+
+    </div>
+    <!-- FIM DO CONTAINER DO LIVRO -->
+
+
+    <!-- ===================================================
+         CONTROLES DO LIVRO
+    ==================================================== -->
+
+    <nav
+      class="book-controls"
+      aria-label="Buchsteuerung"
+    >
+
+
+      <!-- ÁUDIO -->
+
+      <button
+        id="audioButton"
+        type="button"
+      >
+        🔊 Vorlesen
+      </button>
+
+
+      <!-- MODO DE LEITURA -->
+
+      <button
+        id="readingModeButton"
+        type="button"
+      >
+        📖 Lesemodus
+      </button>
+
+
+      <!-- VISÃO GERAL DAS PÁGINAS -->
+
+      <button
+        id="pageMenuButton"
+        type="button"
+        aria-label="Seitenübersicht öffnen"
+      >
+        ▦ Seiten
+      </button>
+
+
+      <!-- =================================================
+           NAVEGAÇÃO
+      ================================================== -->
+
+      <div class="page-navigation">
+
+        <button
+          id="prevPage"
+          class="page-nav-btn"
+          type="button"
+          aria-label="Vorherige Seite"
+        >
+          ‹
+        </button>
+
+
+        <span id="pageCounter">
+          Seite 1
+        </span>
+
+
+        <button
+          id="nextPage"
+          class="page-nav-btn"
+          type="button"
+          aria-label="Nächste Seite"
+        >
+          ›
+        </button>
+
+      </div>
+
+
+      <!-- TELA CHEIA -->
+
+      <button
+        id="fullscreenButton"
+        type="button"
+      >
+        ⛶ Vollbild
+      </button>
+
+
+      <!-- SAIR DO LIVRO -->
+
+      <button
+        id="exitBookButton"
+        type="button"
+        data-exit-url="index.html"
+      >
+        ✕ Beenden
+      </button>
+
+
+    </nav>
+
+
+  </main>
+
+
+  <!-- =====================================================
+       PAINEL LATERAL DE PÁGINAS
+  ====================================================== -->
+
+  <div
+    id="pageMenu"
+    class="page-sidebar"
+    aria-hidden="true"
+  >
+
+    <aside
+      class="page-sidebar-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pageMenuTitle"
+    >
+
+      <div class="page-sidebar-header">
+
+        <h2 id="pageMenuTitle">
+          Seiten
+        </h2>
+
+        <button
+          id="closePageMenu"
+          class="close-page-menu"
+          type="button"
+          aria-label="Seitenübersicht schließen"
+        >
+          ✕
+        </button>
+
+      </div>
+
+
+      <!-- O JAVASCRIPT CRIARÁ AS MINIATURAS AQUI -->
+
+      <div
+        id="pageList"
+        class="page-thumbnail-list"
+      >
+      </div>
+
+    </aside>
+
+  </div>
+
+
+  <!-- =====================================================
+       JAVASCRIPT GERAL DO LIVRO
+  ====================================================== -->
+
+  <script src="book.js"></script>
+
+
+</body>
+
+</html>
