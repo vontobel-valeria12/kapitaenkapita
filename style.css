@@ -762,10 +762,41 @@ section {
 .bottom-space {
   height: 20px;
 }
+
 /* =========================================
    WHATSAPP-KANAL
 ========================================= */
-.whatsapp-nav-link
+
+.whatsapp-nav-link {
+  min-width: 70px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  color: #5f6673;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.whatsapp-nav-link i {
+  font-size: 1.65rem;
+  color: #25d366;
+}
+
+.whatsapp-nav-link:hover,
+.whatsapp-nav-link:focus-visible {
+  color: #1b8f48;
+}
+
+.whatsapp-nav-link span {
+  white-space: nowrap;
+}
+
 
 /* =========================
    TABLET
